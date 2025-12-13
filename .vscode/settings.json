@@ -1,0 +1,52 @@
+{
+    "python.defaultInterpreterPath": "./.venv/bin/python",
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true,
+    "python.linting.mypyEnabled": true,
+    "python.formatting.provider": "black",
+    "python.formatting.blackArgs": ["--line-length=88"],
+    "editor.formatOnSave": true,
+    "python.analysis.typeCheckingMode": "basic",
+    "python.analysis.autoImportCompletions": true,
+    "python.analysis.autoSearchPaths": true,
+    "python.analysis.diagnosticMode": "workspace",
+    "python.analysis.importFormat": "absolute",
+    "python.analysis.completeFunctionParens": true,
+    "python.analysis.indexing": true,
+    "files.associations": {
+        "*.py": "python"
+    },
+    "editor.semanticHighlighting.enabled": true,
+    "editor.semanticTokenColorCustomizations": {
+        "rules": {
+            "module": "#4FC1FF",
+            "class": "#4EC9B0",
+            "function": "#DCDCAA",
+            "variable": "#9CDCFE",
+            "keyword": "#C586C0"
+        }
+    },
+    "python.languageServer": "Pylance",
+    "python.analysis.stubPath": "./.venv/lib/python*/site-packages",
+    "python.terminal.activateEnvironment": true,
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": [
+                    "keyword.control.import.python",
+                    "keyword.control.import.from.python"
+                ],
+                "settings": {
+                    "foreground": "#C586C0",
+                    "fontStyle": "bold"
+                }
+            },
+            {
+                "scope": "entity.name.namespace.python",
+                "settings": {
+                    "foreground": "#4FC1FF"
+                }
+            }
+        ]
+    }
+}
