@@ -3,3 +3,9 @@
 private_key.pem
 public_key.pem
 *.pem
+
+# env & python
+.env
+.venv/
+__pycache__/
+*.pyc
